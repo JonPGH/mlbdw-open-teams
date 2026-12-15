@@ -1,0 +1,176 @@
+MLB Data Warehouse Dynasty
+2027 Constitution and Calendar
+Article I: League Overview
+Name: The league shall be known as "MLB Data Warehouse"
+Platform: FanTrax Fantasy Sports.
+Format: Head-to-Head Categories, 6x6
+League Size: 30 Teams, 6 Divisions (mirroring the MLB system)
+Scoring System:
+● Weekly Head-to-Head matchups with rotisserie-style scoring.
+● Daily lineups.
+● Matchups track points based on cumulative statistics in 12 categories, with
+standings updated weekly.
+● Weekly limits: Teams must hit a minimum of 20 innings pitched and at least two
+games started per week to accrue points for pitching categories.
+Article II: Scoring Categories
+Hitting Categories:
+● Runs
+● Home Runs
+● Runs Batted In
+● Stolen Bases
+● OPS (On Base + Slugging)
+● AVG (Batting Average)
+Pitching Categories:
+● Innings Pitched
+● Strikeouts
+● K% (Strikeout Percentage)
+● WHIP (Walks + Hits per Inning Pitched)
+● ERA (Earned Run Average)
+● SV+HLD (Saves + Holds)
+Regular Season Standings Tiebreak:
+● Head-to-Head record vs. all teams tied with.
+● Fallback: Higher Seed
+Playoff Matchup Tiebreak:
+● Higher Seed
+
+Article III: Rosters and Budget
+Salary Budget: Each team has a budget of $200.
+Salary Increase: Kept players' salaries increase by $3 each year.
+Prospect Eligibility & Roster Limitations:
+● Players with fewer than 50 innings pitched or 130 at-bats don't start their service
+clock (salary increase) until they surpass these thresholds.
+● Only current MiLB players can be picked up in-season (i.e., no current draft
+picks; those are selected in the offseason First-Year Player Draft).
+Team Composition:
+● Maximum of 62 players per team (21 Active, 5 Bench, 10 Injured List, 26 Minor
+Leaguers).
+● Starting Lineup (C, 1B, 2B, 3B, SS, OF, OF, OF, UT, UT, SP, SP, SP, SP, SP, RP,
+RP, RP, RP, P, P)
+● Injured List Enforcement: Roster will become Illegal after (1) period of a player
+being activated from the MLB IL.
+In Season Salary Management:
+In-season salary cap is $300, but teams must be at or below the $200 salary cap by the
+following season's keeper deadline during the offseason.
+Article IV: Entry and Finances
+Entry Fee: $100 per team. Paid through FanTrax directly.
+Article V: Lineups, Waivers, Trades
+Lineup Settings: Lineups are set daily, prior to the start of each player's game.
+Waivers Schedule: Waivers are processed every Monday at 3 a.m.
+FAAB Budget: Each team has a $200 Free Agent Acquisition Budget.
+● Minimum Bid: $1
+● Successful Bid amount will become the player's salary, regardless of whether
+they are in the majors or minors.
+Auto Free-for-All Period: The system automatically changes from Bidding to Free-for-
+All (first come, first serve) mode on Monday at 3 AM ET, immediately following waiver
+processing. Claims remain locked for 7 hours after the changeover, reopening at 10 AM
+ET on Monday
+● Free-for-All operates continuously from Monday 10 AM ET through the start of
+the first game that day, when the system reverts to Bidding mode for weekly
+waiver processing.
+Trade Deadline: Trade deadline is TBA at Midnight eastern
+
+Article VI: Player Eligibility
+Hitter Eligibility Rules: Based on 10 games played at the position in the previous
+season or 10 games in the current season for hitters.
+Pitcher Eligibility Rules: Requires 5 starts in the previous season or 3 in the current
+season to gain SP eligibility, and 8 relief appearances in the previous season or 5 in the
+current season to gain RP eligibility.
+Article VII: League Governance
+Commissioners: John Allen (Blue Jays) and Darren Eisenhauer (Nationals)
+Rule Changes: Any rule changes must be voted on and approved by at least 20 league
+members.
+Dispute Resolution: Disputes (trades or otherwise) will be resolved by the
+commissioners, with input from league members as needed.
+Article VIII: First-Year Player Draft (FYPD) & MLB Auction
+Startup FYPD / Minor League Draft
+Draft Timing: Held every offseason; in 2027 we are looking at starting on Dec. 30 at 8
+a.m.
+Format: 5-round MiLB draft from 2027 moving forward.
+Draft Order: 2027 on will be based on 2026 playoff results. Starting in 2028, draft order
+will be the reverse order of standings.
+Draft Type: Non-snaking format from 2027 on with 4-hour clock and sleep timer from
+midnight to 8 a.m. Eastern.
+Players Available: All prospect eligible players, including International players signed
+by MLB teams. (i.e Roki Sasaki in 2025, Munetaka Murakami in 2026)
+Pick Trading: Draft picks may be traded, if future year picks are traded, Manager must
+pay entry fee through the year they have traded.
+Player Salary: All players selected in the FYPD will have a default $1 salary that will
+not contribute to your cap space until they are activated to the MLB roster.
+Selection limitations: There will only be five rounds. Teams are allowed to have more
+than 26 minor league players in order to select their draft picks.
+Auction Draft
+Salary Cap: All teams must be below the $200 salary cap to participate in the Auction,
+remaining salary becomes your available balance to bid. Managers must have at least
+$1 set aside for all open roster slots. All 26 MLB roster slots must be filled via Auction.
+
+All IL players must be moved to an MLB and minor roster slot before the auction. Teams
+must have less than 26 MLB players rostered to participate in the auction.
+Draft Type: Auction on CouchManagers.com
+Date: TBA based on MLB Lockout situation.
+Initial Bid Time: 6 hours (after one week this time will be reduced)
+Bid Reset Time: 30 minutes
+Sleep Timer: Midnight-8 a.m. Eastern
+Players Available: All non-rostered MLB players. (Prospects cannot be auctioned
+unless they have at least (1) MLB game appearance.)
+Keeper Deadline: One week before Auction
+Article IX: Schedule and Playoff Structure
+Regular Season
+Season Start: TBA (whenever Opening Day happens)
+Regular Season End: TBA
+Total Regular Season Weeks: TBA (going to have to see what owners and union do
+with schedule, the hope is to have everyone play each other once, but no guarantee)
+Total Regular Season Matchups: TBA
+Playoffs
+● 12 teams make the playoffs – 6 division winners, next 6 teams with best record
+● Each round is one week
+● First round – 4 division winners (top 4 seeds) with the best records receive byes
+to the second round; Remaining 8 teams (seeds 5-12) play for one week with 5
+vs. 12, 6 vs. 11, 7 vs. 10, 8 vs. 9)
+● Quarterfinals – Seed #1 vs. #8-9 winner; Seed #2 vs. #7-10 winner; Seed #3 vs.
+#6-11 winner; Seed #4 vs. #5-12 winner
+● Semifinals – Quarterfinal winners (see below)
+● Finals – Semifinal winners
+
+Article X: Prizes and Payouts
+Prize Pool: $3,000 ($3,000, MLBDW will pay the FanTrax League Fee)
+Regular Season Payout:
+● Division winners (6): $100 each ($600 total)
+Playoff Payout:
+● First Round Losers (4 teams): $100 each ($400 total)
+● Quarterfinal losers (4 teams): $150 ($600 total)
+● Semifinal losers (2 teams): $200 ($400 total)
+● Second place: $400
+● First place: $600
+
+2027 Season Calendar
+Dec. 1-Dec. 30: Determine owners returning and fill openings. Owners are allowed to
+trade once they are paid for the 2027 season. If 2028 draft picks are traded, payment
+for the 2028 season must be made to complete the trade. Current roster restrictions (26
+MLB players, 26 Minor League players, 10 IL) remain in place.
+Dec. 30-Jan. ??: FYPD draft begins at 8 a.m. based on the Google Sheet order. Trades
+are allowed during the draft.
+One week before the MLB auction: Roster must be reduced to no more than 26 MLB
+players and 26 Minor League players. No players allowed on IL. Salary for 26 MLB
+players must total no more than $200. The trade window remains open until the auction
+begins.
+Rosters are trimmed to up to 26 Minor League players. Any player with less than 130
+MLB at-bats or less than 50 MLB innings pitched is allowed to be kept as one of the 26
+minor league players. Their salary does not count toward the $200 salary cap.
+Up to 26 MLB players may be retained with a collective salary not exceeding $200. The
+number of players less than 26 retained is the number of players allowed to be
+purchased in the auction. For example, if you keep 18 players, you can add 8 in the
+auction. The players must still complete a starting lineup of C, 1B, 2B, SS, 3B, OF, OF,
+OF, UT, UT, SP, SP, SP, SP, SP, RP, RP, RP, RP, P, P.
+Your auction budget is based on the amount under $200 you have going into the
+auction. So if you are paying $180 for those 18 players, you have $20 to bid on the
+remaining 8 players. The minimum bid is $1 and you must have a 26-player MLB roster
+at the end of the auction. So in this example, you could not keep 18 players for more
+than $192 because you needed a minimum of $8 for the remaining 8 open positions to
+get to an MLB roster of 26.
+TBA (MLB Auction): We hope to have this start near when spring training start date is
+announced. In a non-lockout year we would look to start it 7-10 days after the FYPD is
+completed.
+
+TBA (After MLB Auction complete): After the auction is completed, the trade window
+re-opens. Injured players can be put on the IL list. The first Waiver Wire run will happen
+the following Monday after the auction is completed.
