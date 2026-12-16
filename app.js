@@ -1,7 +1,7 @@
 'use strict';
 let teams=[],selected=0;
 const $=id=>document.getElementById(id);
-const names={Angels:['LAA','#b63042'],Pirates:['PIT','#c69b26'],Rockies:['COL','#69568c'],Rangers:['TEX','#2364a0']};
+const names={Angels:['LAA','#b63042'],Yankees:['NYY','#1c2841'],Orioles:['BAL','#df6524']};
 function node(tag,text,cls){const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n;}
 function renderCards(){
  $('team-cards').replaceChildren();
